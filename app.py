@@ -4,8 +4,8 @@ from flask import Flask, request, jsonify
 
 app = Flask(__name__)
 
-BOT_TOKEN = os.getenv("BOT_TOKEN", "").strip()
-ADMIN_USERNAME = os.getenv("ADMIN_USERNAME", "").strip().lstrip("@")
+BOT_TOKEN = os.getenv("8877018791:AAFGTqJ_BY4kCtbijaswNWXw0m6lA8IGdD4", "").strip()
+ADMIN_USERNAME = os.getenv("sonydigitall", "").strip().lstrip("@")
 ADMIN_ID = os.getenv("ADMIN_ID", "").strip()
 WEBHOOK_SECRET = os.getenv("WEBHOOK_SECRET", "").strip()
 
