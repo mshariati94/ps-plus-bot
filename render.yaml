@@ -1,0 +1,18 @@
+services:
+  - type: web
+    name: ps-plus-telegram-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
+    healthCheckPath: /health
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_USERNAME
+        sync: false
+      - key: ADMIN_ID
+        sync: false
+      - key: WEBHOOK_SECRET
+        generateValue: true
+      - key: PYTHON_VERSION
+        value: "3.13"
